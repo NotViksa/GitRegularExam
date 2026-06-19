@@ -1,1 +1,1 @@
-public class AuthService {}
+public class AuthService { public bool Login() => false; }
