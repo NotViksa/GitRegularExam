@@ -1,1 +1,1 @@
-{"security": {"level": "high"}, "auth": {"enabled": true}}
+{"security": {"level": "high"}, "auth": {"enabled": true}, "ui": {"theme": "light"}}

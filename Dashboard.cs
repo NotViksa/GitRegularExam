@@ -1,1 +1,1 @@
-public class Dashboard {}
+public class Dashboard { public void Render() { /* UI code */ } }
