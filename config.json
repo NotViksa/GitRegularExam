@@ -1,1 +1,1 @@
-{"security": {"level": "high"}}
+{"security": {"level": "high"}, "auth": {"enabled": true}}
