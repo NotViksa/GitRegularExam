@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "Pre-commit: Checking code formatting..."
+dotnet format ExamProject.sln --verify-no-changes --verbosity diagnostic
+if [ $? -ne 0 ]; then
+  echo "Code formatting errors found. Run 'dotnet format' and stage the changes."
+  exit 1
+fi
