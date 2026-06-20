@@ -1,0 +1,7 @@
+#!/bin/bash
+echo "Pre-push: Running unit tests..."
+dotnet test ExamTests/ExamTests.csproj
+if [ $? -ne 0 ]; then
+  echo "Tests failed. Fix them before pushing."
+  exit 1
+fi
