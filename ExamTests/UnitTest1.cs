@@ -9,7 +9,7 @@ namespace ExamTests
         public void Add_ReturnsSum()
         {
             var calc = new Calculator();
-            Assert.Equal(999, calc.Add(2, 3));
+            Assert.Equal(5, calc.Add(2, 3));
         }
     }
 }
